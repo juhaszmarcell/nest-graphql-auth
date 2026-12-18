@@ -28,7 +28,7 @@
     "clean_env:postgres": "docker-compose -f ./environment/postgres/docker-compose.yaml down"
   },
   "dependencies": {
-    "@apollo/subgraph": "^2.7.1",
+    "@apollo/subgraph": "^2.17.0",
     "@nestjs/apollo": "^12.1.0",
     "@nestjs/axios": "^3.0.1",
     "@nestjs/cli": "^10.4.5",
